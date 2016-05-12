@@ -22,11 +22,13 @@ Usage
 Setup
 Including in your project via :
 
-   gradle :
+   gradle : 
+
                  compile 'com.brandedme.hossamhassan.InstaMonitor:InstaMonitor:1.0.2'
 Or
 
    Maven  :
+
                  <dependency>
                    <groupId>com.brandedme.hossamhassan.InstaMonitor</groupId>
                    <artifactId>InstaMonitor</artifactId>
