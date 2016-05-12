@@ -1,13 +1,16 @@
 InstaMonitor
 InstaMonitor is an Android library that can provide the following for any application:
 
-Period of time for which the application was open
-Period of time spent on each Activity
-Period of time spent on each Fragment
-Include reset function to delete all saved stats
-Include ignore(Activity) to ignore speciﬁc activities from tracking
-Use local storage to store the results across application sessions
+
+-Period of time for which the application was open
+-Period of time spent on each Activity
+-Period of time spent on each Fragment
+-Include reset function to delete all saved stats
+-Include ignore(Activity) to ignore speciﬁc activities from tracking
+-Use local storage to store the results across application sessions
+
 Let's get started:
+
 Usage
    just one line of code to add to your Application class:
 
