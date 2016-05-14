@@ -27,7 +27,7 @@ Including in your project via :
 
    gradle : 
 
-                 compile 'com.brandedme.hossamhassan.InstaMonitor:InstaMonitor:1.0.7'
+                 compile 'com.brandedme.hossamhassan.InstaMonitor:InstaMonitor:1.0.9'
 Or
 
    Maven  :
@@ -35,6 +35,6 @@ Or
                  <dependency>
                    <groupId>com.brandedme.hossamhassan.InstaMonitor</groupId>
                    <artifactId>InstaMonitor</artifactId>
-                   <version>1.0.7</version>
+                   <version>1.0.9</version>
                    <type>pom</type>
                  </dependency>
