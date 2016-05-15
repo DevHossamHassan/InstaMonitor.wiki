@@ -27,7 +27,7 @@ Including in your project via :
 
    gradle : 
 
-                 compile 'com.brandedme.hossamhassan.InstaMonitor:InstaMonitor:1.0.9'
+                 compile 'com.brandedme.hossamhassan.InstaMonitor:InstaMonitor:1.1.1'
 Or
 
    Maven  :
